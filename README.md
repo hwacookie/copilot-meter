@@ -206,9 +206,17 @@ This occurs when historical data points don't have any associated contexts (typi
 
 ---
 
+## � Author
+
+**Hauke Walden**
+- GitHub: [@hwacookie](https://github.com/hwacookie)
+- Repository: [hwacookie/copilot-meter](https://github.com/hwacookie/copilot-meter)
+
+---
+
 ## 📝 License
 
-[MIT](LICENSE)
+[MIT](LICENSE) - Copyright (c) 2026 Hauke Walden
 
 ---
 

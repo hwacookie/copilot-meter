@@ -855,5 +855,6 @@ Potential areas for expansion:
 
 ---
 
+**Author:** Hauke Walden ([@hwacookie](https://github.com/hwacookie))  
 **Last Updated:** February 6, 2026  
 **Extension Version:** 0.0.3 (with cost report visualization)

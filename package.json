@@ -3,11 +3,12 @@
   "displayName": "Copilot Meter",
   "description": "Monitor your GitHub Copilot spending in real-time",
   "version": "0.0.1",
+  "author": "Hauke Walden",
   "publisher": "HaukeWalden",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR-USERNAME/copilot-meter"
+    "url": "https://github.com/hwacookie/copilot-meter"
   },
   "keywords": [
     "github",

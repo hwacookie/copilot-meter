@@ -1,3 +1,10 @@
+/**
+ * Copilot Meter - Cost Report Provider
+ * Author: Hauke Walden
+ * Copyright (c) 2026 Hauke Walden
+ * Licensed under MIT License
+ */
+
 import * as vscode from 'vscode';
 
 interface ContextInfo {

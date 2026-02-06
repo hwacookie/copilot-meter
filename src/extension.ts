@@ -1,3 +1,10 @@
+/**
+ * Copilot Meter - VS Code Extension
+ * Author: Hauke Walden
+ * Copyright (c) 2026 Hauke Walden
+ * Licensed under MIT License
+ */
+
 import * as vscode from 'vscode';
 import * as fs from 'fs';
 import * as path from 'path';

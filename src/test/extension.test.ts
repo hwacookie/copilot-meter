@@ -1,3 +1,10 @@
+/**
+ * Copilot Meter - Test Suite
+ * Author: Hauke Walden
+ * Copyright (c) 2026 Hauke Walden
+ * Licensed under MIT License
+ */
+
 import * as assert from 'assert';
 
 // You can import and use all API from the 'vscode' module
