@@ -1,0 +1,25 @@
+# Build output
+out/
+dist/
+*.vsix
+
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.vscode-test/
+
+# Runtime data - DO NOT COMMIT
+data.json
+data.json.lock
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test artifacts
+.vscode-test.mjs
